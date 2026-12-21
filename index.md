@@ -2,6 +2,8 @@
 layout: default
 ---
 
+<!-- This comment prevents the page title from being the first heading on the page -->
+
 ## Latest Transmission
 
 {% for post in site.posts limit:1 %}
