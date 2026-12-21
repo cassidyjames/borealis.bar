@@ -168,6 +168,48 @@ img {
   overflow: hidden;
 }
 
+.pager {
+  margin-block-start: 4rem;
+
+  a::before {
+    color: var(--accent);
+    display: block;
+    font-family: "Spectre";
+    font-weight: normal;
+    opacity: 1;
+  }
+
+  a[rel="prev"] {
+    margin-inline-start: auto;
+    right: 1em;
+    text-align: end;
+
+    &::before {
+      content: "Older";
+    }
+  }
+
+  a[rel="next"] {
+    margin-inline-end: auto;
+    text-align: start;
+
+    &::before {
+      content: "Newer";
+    }
+  }
+}
+
+footer {
+  font-size: 0.8rem;
+  margin-block-start: 4rem;
+  opacity: 0.8;
+  text-align: center;
+
+  p {
+    margin-block: 0.5em;
+  }
+}
+
 @font-face {
   font-family: "Spectre";
   src:

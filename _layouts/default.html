@@ -73,5 +73,9 @@ layout: default
     <h1 alt="{{ site.title }}">{{ site.title }}</h1>
 <p>{{ site.description }}</p>
     {{ content }}
+    <footer>
+      <p>©{{ site.time | date: '%Y' }} <a href="{{ site.author_website }}">{{ site.author }}</a></p>
+      <p>Updated <time datetime="{{ site.time }}" title="{{ site.time }}">{{ site.time | date: '%Y%m%d.%H%M' }}</time></p>
+    </footer>
   </body>
 </html>
