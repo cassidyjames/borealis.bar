@@ -1,11 +1,12 @@
-title: Blaede Cantina
-description: Celebrating 34 years of scum and villainy
+title: Boreali’s Bar
+description: Revnog, ale, & sabacc near the rocky mountains of Vandor-1
 author: Cassidy James
 theme-color: "#1cfbfd"
 card: /images/card.png
 
-domain: cantina.blaede.family
+domain: borealis.bar
 baseurl: ""
+email: hellothere@borealis.bar
 
 markdown: kramdown
 permalink: /:title
