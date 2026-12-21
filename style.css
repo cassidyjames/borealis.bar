@@ -13,7 +13,7 @@
     'dlig' 1, /* Discretionary ligatures */
     'liga' 1, 'calt' 1; /* Fix for Chrome */
   font-size: 24px;
-  font-weight: 500;
+  font-weight: 600;
   line-height: 1.33;
 
   --bg: black;
@@ -32,9 +32,14 @@
 html {
   background-attachment: fixed;
   background-image:
-    linear-gradient(to bottom, rgba(0 0 0 / 0.67), rgba(0 0 0 / 0.85)),
-    url("images/noise.svg");
-  background-size: 250px;
+    linear-gradient(to bottom, rgba(0 10 10 / 0.67), rgba(0 80 80 / 0.85)),
+    url("images/noise.svg"),
+    url("images/vandor.webp");
+  background-position: center;
+  background-size:
+    100%,
+    250px,
+    cover;
   margin: 0;
   padding: 0;
 }
@@ -69,7 +74,7 @@ nav {
 h1, h2, h3, h4, h5, h6 {
   font-family: "Spectre";
   font-weight: 500;
-  line-height: 0.8;
+  line-height: 0.85;
   margin-block: 2em 0em;
 
   a {
@@ -101,7 +106,7 @@ h1 {
     font-family: "Spectre";
     font-weight: normal;
     line-height: 0.8;
-    margin: 0;
+    margin-block: 0.33em 0;
     opacity: 0.5;
   }
 }

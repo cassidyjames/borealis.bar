@@ -14,7 +14,7 @@ layout: default
 {{ post.content }}
 </div>
 
-[Read more →]({{ post.url }})
+[More →]({{ post.url }})
 
 {% endfor %}
 
@@ -27,4 +27,4 @@ More often than annual. We promise. Join us at Launch Pad in Aurora on select ni
 
 ![Beer with the Launch Pad logo, with credits and a DL-44 blaster in the background](images/launchpad.jpg)
 
-Email [cantina@blaede.family](mailto:cantina@blaede.family?subject=Sabacc) for more info.
+Send a transmission to [{{ site.email }}](mailto:{{ site.email }}?subject=Sabacc) for more info.

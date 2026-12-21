@@ -17,7 +17,13 @@ layout: default
     <meta property="og:type" content="website" />
     <link rel="canonical" content="{{ page.url | absolute_url }}" />
 
-    <title>{% if page_title %}{{ page_title }} &sdot; {% endif %}{{ site.title }}</title>
+    <title>
+      {% if page_title %}
+        {{ page_title }} &sdot; {{ site.title }}
+      {% else %}
+        {{ site.title }} &sdot; {{ site.description }}
+      {% endif %}
+    </title>
     <meta property="og:site_name" content="{{ site.title }}" />
     <meta property="og:title" content="{{ page_title | default: site.title }}" />
     <meta name="twitter:title" content="{{ page_title | default: site.title }}">
@@ -64,8 +70,8 @@ layout: default
         {% endunless %}
       {% endfor %}
     </nav>
-    <h1 alt="Blaede Cantina">Blaede Cantina</h1>
-<p>@ Flanders Outpost & beyond</p>
+    <h1 alt="{{ site.title }}">{{ site.title }}</h1>
+<p>{{ site.description }}</p>
     {{ content }}
   </body>
 </html>
