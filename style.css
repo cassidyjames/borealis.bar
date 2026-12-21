@@ -12,7 +12,7 @@
     'frac' 1, /* Fractions */
     'dlig' 1, /* Discretionary ligatures */
     'liga' 1, 'calt' 1; /* Fix for Chrome */
-  font-size: 24px;
+  font-size: min(100vw / 22.5, 24px); /* 16px at 360 wide, max of 24px */
   font-weight: 600;
   line-height: 1.33;
 
@@ -46,7 +46,7 @@ html {
 
 body {
   margin-inline: auto;
-  max-width: 24rem;
+  max-width: 26rem;
   padding: 1rem;
 }
 
